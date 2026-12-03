@@ -30,16 +30,16 @@
     "semver": "^7.8.6"
   },
   "optionalDependencies": {
-    "@fugood/whisper.node": "^1.2.0-rc.1",
+    "@fugood/whisper.node": "^1.2.0-rc.3",
     "@electron/winstaller": "^5.4.0"
   },
   "devDependencies": {
     "@eslint/js": "^10.0.1",
-    "electron": "^45.2.2",
+    "electron": "^45.6.0",
     "electron-builder": "^26.18.0",
-    "eslint": "^10.14.0",
-    "prettier": "^3.9.10",
-    "vitest": "^5.1.0"
+    "eslint": "^10.16.0",
+    "prettier": "^3.10.2",
+    "vitest": "^5.1.2"
   },
   "overrides": {
     "@electron/get": {
@@ -50,7 +50,8 @@
     "fast-uri": "3.1.9",
     "http-cache-semantics": "4.3.0",
     "js-yaml": "4.3.2",
-    "minimatch": "^11.0.4"
+    "minimatch": "11.0.10",
+    "tar": "8.0.2"
   },
   "build": {
     "appId": "org.fnbubbles420.speech-to-text",
@@ -90,7 +91,7 @@
     }
   },
   "allowScripts": {
-    "@fugood/whisper.node@1.2.0-rc.1": true,
+    "@fugood/whisper.node@1.2.0-rc.3": true,
     "@electron/winstaller@5.4.0": true,
     "electron-winstaller@5.4.0": true
   }

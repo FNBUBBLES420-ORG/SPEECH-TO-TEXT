@@ -1,4 +1,4 @@
-# Speech-to-Text Application v2.0.0 Windows EXE Release
+# Speech-to-Text Application v2.0.8 Windows EXE Release
 
 This release is for end users installing the Windows `.exe` version of Speech-to-Text Application.
 
@@ -9,8 +9,20 @@ Speech-to-Text Application is a privacy-focused desktop app for live speech-to-t
 Use the Windows installer attached to this release:
 
 ```text
-V201-Speech-To-Text-2.0.0.exe
+Speech-to-Text Application Setup 2.0.8.exe
 ```
+
+## What's New in v2.0.8
+
+- Updated Electron, Electron Builder, ESLint, Vitest, and supporting packages.
+- Patched vulnerable `fast-uri`, `minimatch`, and `undici` dependency paths.
+- Added dependency overrides that keep patched transitive packages installed without downgrading direct dependencies.
+- Expanded Snyk dependency and source-code scanning to include low, medium, and high severity findings.
+- Fixed Windows CI path validation so tests work for every Windows user profile.
+- Fixed CI installer packaging so builds do not attempt to publish without a GitHub token.
+- Verified the Windows installer, live installation details, uninstaller, and current-user installation flow.
+
+Security checks for this release completed with zero npm audit vulnerabilities, zero open Dependabot alerts, and zero Snyk dependency or source-code findings.
 
 ## Install
 
@@ -211,7 +223,7 @@ The uninstaller removes the app install directory and the app registry key.
 ## Version
 
 ```text
-Application version: 2.0.0
+Application version: 2.0.8
 Release type: Windows EXE installer
 Platform: Windows 10 / Windows 11
 Install scope: Current user
